@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797348645072,
+  "lastUpdate": 1797348671716,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -800033,90 +800033,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "49699333+dependabot[bot]@users.noreply.github.com",
-            "name": "dependabot[bot]",
-            "username": "dependabot[bot]"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "b42319d1f1e69ad3d3834803c81fa99b9ce73ee3",
-          "message": "Build(deps): Bump the github-actions group with 2 updates (#2409)\n\nBumps the github-actions group with 2 updates: [docker/login-action](https://github.com/docker/login-action) and [azure/setup-helm](https://github.com/azure/setup-helm).\n\n\nUpdates `docker/login-action` from 4.7.0 to 4.8.0\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/81c6f93d4bc991e510b342a00b419b3bb4efc5c6...8aa5831fb8d48d8f76594c7ddde61ae58019f550)\n\nUpdates `azure/setup-helm` from 5.0.1 to 5.1.0\n- [Release notes](https://github.com/azure/setup-helm/releases)\n- [Changelog](https://github.com/Azure/setup-helm/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/azure/setup-helm/compare/9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310...2f5e7bc67f1f9972ab16657bb795f36d8f04de0e)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: github-actions\n- dependency-name: azure/setup-helm\n  dependency-version: 5.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: github-actions\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-          "timestamp": "2026-11-17T23:44:10-08:00",
-          "tree_id": "d1c87fd6c654583056db60044743d15ca2504378",
-          "url": "https://github.com/microsoft/garnet/commit/b42319d1f1e69ad3d3834803c81fa99b9ce73ee3"
-        },
-        "date": 1794988233521,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
-            "value": 149.23897656527433,
-            "unit": "ns",
-            "range": "± 3.2544035850068695"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
-            "value": 154.96505419413248,
-            "unit": "ns",
-            "range": "± 2.8549532717103396"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
-            "value": 136.53066873550415,
-            "unit": "ns",
-            "range": "± 3.050419153528302"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
-            "value": 132.74858156840006,
-            "unit": "ns",
-            "range": "± 2.3482371485534905"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
-            "value": 178.2452258196744,
-            "unit": "ns",
-            "range": "± 6.636018067905342"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
-            "value": 159.99744279044015,
-            "unit": "ns",
-            "range": "± 1.7069291912923967"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
-            "value": 96.25983834266663,
-            "unit": "ns",
-            "range": "± 1.3547263529008728"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
-            "value": 73.47087676708514,
-            "unit": "ns",
-            "range": "± 0.788789753811414"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
-            "value": 96.8103289604187,
-            "unit": "ns",
-            "range": "± 0.9268086154450594"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
-            "value": 144.61705419752332,
-            "unit": "ns",
-            "range": "± 3.4039922664169073"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "15467143+TedHartMS@users.noreply.github.com",
             "name": "Ted Hart",
             "username": "TedHartMS"
@@ -804227,6 +804143,90 @@ window.BENCHMARK_DATA = {
             "value": 245.3053124745687,
             "unit": "ns",
             "range": "± 3.5821329037350806"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "kmontrose@microsoft.com",
+            "name": "kevin-montrose",
+            "username": "kevin-montrose"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8d1940c0c36f3a9499ff8be62267b62419d649a1",
+          "message": "Harden transaction + scan tests (#2492)\n\n* rework some transaction tests to use GCS to reduce flakiness\n\n* rework more transaction tests to use GCS\n\n---------\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-15T10:23:28-05:00",
+          "tree_id": "34f49ee5e1cc208af62f79ab0a7b3e8d151c8b75",
+          "url": "https://github.com/microsoft/garnet/commit/8d1940c0c36f3a9499ff8be62267b62419d649a1"
+        },
+        "date": 1797348664500,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
+            "value": 202.02111330899325,
+            "unit": "ns",
+            "range": "± 4.982882807451475"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
+            "value": 220.7695738474528,
+            "unit": "ns",
+            "range": "± 1.7967292422803782"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
+            "value": 215.94630400339761,
+            "unit": "ns",
+            "range": "± 1.8249485216722487"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
+            "value": 226.86343363353186,
+            "unit": "ns",
+            "range": "± 1.5696754851740227"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
+            "value": 241.58717564174108,
+            "unit": "ns",
+            "range": "± 1.217526521501571"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
+            "value": 242.74217165433444,
+            "unit": "ns",
+            "range": "± 1.2895992802145606"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
+            "value": 147.463793020982,
+            "unit": "ns",
+            "range": "± 0.6049061372666233"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
+            "value": 119.74597136179607,
+            "unit": "ns",
+            "range": "± 1.5566269349931072"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
+            "value": 153.17131280899048,
+            "unit": "ns",
+            "range": "± 1.031951194152548"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
+            "value": 226.288423538208,
+            "unit": "ns",
+            "range": "± 0.8906759676052167"
           }
         ]
       }
