@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797355715853,
+  "lastUpdate": 1797355758108,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -755311,36 +755311,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "jack@metajack.im",
-            "name": "Jack Moffitt",
-            "username": "metajack"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09",
-          "message": "Add 2-bit and 4-bit spherical quantization to vector sets (#2392)\n\n* Add 2-bit and 4-bit spherical quantization to vector sets\n\n* address feedback\n\n---------\n\nCo-authored-by: Jack Moffitt <jackmoffitt@microsoft.com>\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T10:57:13-05:00",
-          "tree_id": "c88d38b5759295860cba4fd90659f192ea6d256f",
-          "url": "https://github.com/microsoft/garnet/commit/7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09"
-        },
-        "date": 1795104027685,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.BasicOperations.InlinePing(Params: None)",
-            "value": 101.89307734795979,
-            "unit": "ns",
-            "range": "± 0.3915847974824754"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "badrishc@microsoft.com",
             "name": "Badrish Chandramouli",
             "username": "badrishc"
@@ -756805,6 +756775,36 @@ window.BENCHMARK_DATA = {
             "value": 53.457668783573006,
             "unit": "ns",
             "range": "± 0.8296699101028815"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19b10874bbd668cdf3117eea6a510f8379ca9f8b",
+          "message": "[Lua] Avoid starving LuaTimeoutManager registrations and guard RequestTimeout race (#2467)\n\n* fix(lua): avoid starving LuaTimeoutManager registrations and guard RequestTimeout race\n\n* fix(lua): allow RequestTimeout delivery while SessionScriptCache is draining\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T12:25:44-05:00",
+          "tree_id": "b3405d6fe796c4b5aa51f6ad240071c533cf9d4b",
+          "url": "https://github.com/microsoft/garnet/commit/19b10874bbd668cdf3117eea6a510f8379ca9f8b"
+        },
+        "date": 1797355744756,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.BasicOperations.InlinePing(Params: None)",
+            "value": 75.32093073640551,
+            "unit": "ns",
+            "range": "± 0.27017179305312417"
           }
         ]
       }
