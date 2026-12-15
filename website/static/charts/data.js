@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797356051159,
+  "lastUpdate": 1797356074115,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -779621,120 +779621,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "jack@metajack.im",
-            "name": "Jack Moffitt",
-            "username": "metajack"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09",
-          "message": "Add 2-bit and 4-bit spherical quantization to vector sets (#2392)\n\n* Add 2-bit and 4-bit spherical quantization to vector sets\n\n* address feedback\n\n---------\n\nCo-authored-by: Jack Moffitt <jackmoffitt@microsoft.com>\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T10:57:13-05:00",
-          "tree_id": "c88d38b5759295860cba4fd90659f192ea6d256f",
-          "url": "https://github.com/microsoft/garnet/commit/7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09"
-        },
-        "date": 1795104324494,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
-            "value": 18774.35364786784,
-            "unit": "ns",
-            "range": "± 183.02637365663392"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
-            "value": 33036.82055194561,
-            "unit": "ns",
-            "range": "± 111.645611508507"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
-            "value": 12657.130151601938,
-            "unit": "ns",
-            "range": "± 46.14571296305475"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
-            "value": 23390.044365516074,
-            "unit": "ns",
-            "range": "± 118.828630786549"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
-            "value": 123066.51160481772,
-            "unit": "ns",
-            "range": "± 1132.7243219131915"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
-            "value": 14019.63598045936,
-            "unit": "ns",
-            "range": "± 55.18588482100374"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
-            "value": 13907.13833618164,
-            "unit": "ns",
-            "range": "± 18.880636010080387"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
-            "value": 11759.402606670674,
-            "unit": "ns",
-            "range": "± 70.04885748838218"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
-            "value": 11844.013641357422,
-            "unit": "ns",
-            "range": "± 14.479492089453368"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
-            "value": 94385.1557820638,
-            "unit": "ns",
-            "range": "± 259.86236297725026"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
-            "value": 18695.626717122395,
-            "unit": "ns",
-            "range": "± 148.74389734059832"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
-            "value": 18914.234048696664,
-            "unit": "ns",
-            "range": "± 29.852694031146434"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
-            "value": 12483.437513224284,
-            "unit": "ns",
-            "range": "± 18.654537232236265"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
-            "value": 13273.570120675224,
-            "unit": "ns",
-            "range": "± 113.53722648704125"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
-            "value": 104828.7932035006,
-            "unit": "ns",
-            "range": "± 191.29211066769886"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "badrishc@microsoft.com",
             "name": "Badrish Chandramouli",
             "username": "badrishc"
@@ -785315,6 +785201,120 @@ window.BENCHMARK_DATA = {
             "value": 82665.60682896206,
             "unit": "ns",
             "range": "± 360.5844650896825"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19b10874bbd668cdf3117eea6a510f8379ca9f8b",
+          "message": "[Lua] Avoid starving LuaTimeoutManager registrations and guard RequestTimeout race (#2467)\n\n* fix(lua): avoid starving LuaTimeoutManager registrations and guard RequestTimeout race\n\n* fix(lua): allow RequestTimeout delivery while SessionScriptCache is draining\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T12:25:44-05:00",
+          "tree_id": "b3405d6fe796c4b5aa51f6ad240071c533cf9d4b",
+          "url": "https://github.com/microsoft/garnet/commit/19b10874bbd668cdf3117eea6a510f8379ca9f8b"
+        },
+        "date": 1797356037487,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
+            "value": 12951.219662984213,
+            "unit": "ns",
+            "range": "± 186.40138132851436"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
+            "value": 25671.276532854354,
+            "unit": "ns",
+            "range": "± 212.34297359878053"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
+            "value": 9636.104703776042,
+            "unit": "ns",
+            "range": "± 132.53277146025226"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
+            "value": 22586.118497576033,
+            "unit": "ns",
+            "range": "± 204.94469937256147"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
+            "value": 103511.43071637835,
+            "unit": "ns",
+            "range": "± 1218.063006494201"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
+            "value": 10102.895035807293,
+            "unit": "ns",
+            "range": "± 69.94583793326306"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
+            "value": 10807.62109022874,
+            "unit": "ns",
+            "range": "± 75.70210385203441"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
+            "value": 8758.623277282715,
+            "unit": "ns",
+            "range": "± 83.67353720649413"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
+            "value": 11212.120725504557,
+            "unit": "ns",
+            "range": "± 89.69633170114463"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
+            "value": 83705.79725529597,
+            "unit": "ns",
+            "range": "± 706.3731021790417"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
+            "value": 12416.28604736328,
+            "unit": "ns",
+            "range": "± 124.40147471678274"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
+            "value": 14603.523072306316,
+            "unit": "ns",
+            "range": "± 182.17179374999864"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
+            "value": 9751.73868001302,
+            "unit": "ns",
+            "range": "± 60.942423117223434"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
+            "value": 13191.189272367037,
+            "unit": "ns",
+            "range": "± 58.51977472436946"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
+            "value": 93148.54272460938,
+            "unit": "ns",
+            "range": "± 542.1276943228603"
           }
         ]
       }
