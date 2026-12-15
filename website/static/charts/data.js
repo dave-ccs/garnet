@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797351060548,
+  "lastUpdate": 1797351074224,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -730701,54 +730701,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "15467143+TedHartMS@users.noreply.github.com",
-            "name": "Ted Hart",
-            "username": "TedHartMS"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "b5a450e7700ab04a271e0cc55521f92fb85de43b",
-          "message": "Fix missing diagnostics build inputs in Linux Docker images (#2408)",
-          "timestamp": "2026-11-18T10:49:12-08:00",
-          "tree_id": "c1f2a93876bffc7080fee5005324c01fbd9a2940",
-          "url": "https://github.com/microsoft/garnet/commit/b5a450e7700ab04a271e0cc55521f92fb85de43b"
-        },
-        "date": 1795027952248,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: AAD)",
-            "value": 12009.032019478935,
-            "unit": "ns",
-            "range": "± 114.35986537189004"
-          },
-          {
-            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: ACL)",
-            "value": 11846.93624005999,
-            "unit": "ns",
-            "range": "± 109.49903218488816"
-          },
-          {
-            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: AOF)",
-            "value": 10973.840589523315,
-            "unit": "ns",
-            "range": "± 212.6689243329108"
-          },
-          {
-            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: None)",
-            "value": 11160.025213623047,
-            "unit": "ns",
-            "range": "± 111.66350354110874"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "jack@metajack.im",
             "name": "Jack Moffitt",
             "username": "metajack"
@@ -733095,6 +733047,54 @@ window.BENCHMARK_DATA = {
             "value": 15557.009891764323,
             "unit": "ns",
             "range": "± 136.85604080116192"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19890aac7990dd6d8f9e4dcf001dffea66ca4dbd",
+          "message": "[RESP] Fix 32-bit RDB length decoding offset and validate RESTORE payload bounds (#2465)\n\n* fix(resp): decode 32-bit RDB length at slice offset and validate RESTORE payload bounds\n\n* fix(resp): require exact 0x80 marker for 32-bit RDB length decoding\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T11:05:59-05:00",
+          "tree_id": "8fd0c00f7b06cf840084df7477299a77b953439c",
+          "url": "https://github.com/microsoft/garnet/commit/19890aac7990dd6d8f9e4dcf001dffea66ca4dbd"
+        },
+        "date": 1797351053548,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: AAD)",
+            "value": 18922.95294424204,
+            "unit": "ns",
+            "range": "± 33.14524753573756"
+          },
+          {
+            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: ACL)",
+            "value": 19061.946931966148,
+            "unit": "ns",
+            "range": "± 75.8260478158138"
+          },
+          {
+            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: AOF)",
+            "value": 20269.07975870768,
+            "unit": "ns",
+            "range": "± 149.15947313094125"
+          },
+          {
+            "name": "BDN.benchmark.Operations.PubSubOperations.Publish(Params: None)",
+            "value": 18932.870261056083,
+            "unit": "ns",
+            "range": "± 65.83922166678917"
           }
         ]
       }
