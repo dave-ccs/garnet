@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797351384307,
+  "lastUpdate": 1797351398389,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -817439,120 +817439,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "15467143+TedHartMS@users.noreply.github.com",
-            "name": "Ted Hart",
-            "username": "TedHartMS"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "b5a450e7700ab04a271e0cc55521f92fb85de43b",
-          "message": "Fix missing diagnostics build inputs in Linux Docker images (#2408)",
-          "timestamp": "2026-11-18T10:49:12-08:00",
-          "tree_id": "c1f2a93876bffc7080fee5005324c01fbd9a2940",
-          "url": "https://github.com/microsoft/garnet/commit/b5a450e7700ab04a271e0cc55521f92fb85de43b"
-        },
-        "date": 1795028259674,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
-            "value": 12146.166687011719,
-            "unit": "ns",
-            "range": "± 87.10244358837454"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
-            "value": 21021.239580426896,
-            "unit": "ns",
-            "range": "± 182.0214234079883"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
-            "value": 9579.697527204242,
-            "unit": "ns",
-            "range": "± 61.35649934895305"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
-            "value": 17202.30712890625,
-            "unit": "ns",
-            "range": "± 156.17372918406664"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
-            "value": 90611.36149088542,
-            "unit": "ns",
-            "range": "± 660.3655715191187"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
-            "value": 8868.467712402344,
-            "unit": "ns",
-            "range": "± 65.11556809952978"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
-            "value": 10048.053247788373,
-            "unit": "ns",
-            "range": "± 204.2791600664717"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
-            "value": 8805.26412160773,
-            "unit": "ns",
-            "range": "± 191.31190126086514"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
-            "value": 9333.465009416852,
-            "unit": "ns",
-            "range": "± 282.0219260706043"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
-            "value": 68388.54135366586,
-            "unit": "ns",
-            "range": "± 633.434171084969"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
-            "value": 12525.728047688803,
-            "unit": "ns",
-            "range": "± 82.0503249864688"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
-            "value": 13868.305969238281,
-            "unit": "ns",
-            "range": "± 143.41988312449425"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
-            "value": 9075.740356445312,
-            "unit": "ns",
-            "range": "± 66.06092447405648"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
-            "value": 10564.904433030348,
-            "unit": "ns",
-            "range": "± 44.40589740767464"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
-            "value": 76602.1923828125,
-            "unit": "ns",
-            "range": "± 663.7546165181071"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "jack@metajack.im",
             "name": "Jack Moffitt",
             "username": "metajack"
@@ -823133,6 +823019,120 @@ window.BENCHMARK_DATA = {
             "value": 108164.31696965144,
             "unit": "ns",
             "range": "± 475.63489046702887"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19890aac7990dd6d8f9e4dcf001dffea66ca4dbd",
+          "message": "[RESP] Fix 32-bit RDB length decoding offset and validate RESTORE payload bounds (#2465)\n\n* fix(resp): decode 32-bit RDB length at slice offset and validate RESTORE payload bounds\n\n* fix(resp): require exact 0x80 marker for 32-bit RDB length decoding\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T11:05:59-05:00",
+          "tree_id": "8fd0c00f7b06cf840084df7477299a77b953439c",
+          "url": "https://github.com/microsoft/garnet/commit/19890aac7990dd6d8f9e4dcf001dffea66ca4dbd"
+        },
+        "date": 1797351371702,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
+            "value": 19281.21317545573,
+            "unit": "ns",
+            "range": "± 171.59842706408722"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
+            "value": 30111.44060407366,
+            "unit": "ns",
+            "range": "± 174.27060508757765"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
+            "value": 12380.121084359977,
+            "unit": "ns",
+            "range": "± 43.354617728328186"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
+            "value": 22840.201009114582,
+            "unit": "ns",
+            "range": "± 144.81701530488064"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
+            "value": 122182.51302083333,
+            "unit": "ns",
+            "range": "± 1216.706426888246"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
+            "value": 14980.648149762836,
+            "unit": "ns",
+            "range": "± 38.677228908212975"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
+            "value": 12424.94386945452,
+            "unit": "ns",
+            "range": "± 59.403246619253075"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
+            "value": 11431.89707438151,
+            "unit": "ns",
+            "range": "± 60.759003871134425"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
+            "value": 11257.723454066685,
+            "unit": "ns",
+            "range": "± 52.150544709518236"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
+            "value": 94212.71606445312,
+            "unit": "ns",
+            "range": "± 585.8923706150123"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
+            "value": 17420.80546061198,
+            "unit": "ns",
+            "range": "± 121.68075819680854"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
+            "value": 17148.644365583146,
+            "unit": "ns",
+            "range": "± 181.09865822790508"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
+            "value": 12454.293932233539,
+            "unit": "ns",
+            "range": "± 75.75648256832935"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
+            "value": 12636.983642578125,
+            "unit": "ns",
+            "range": "± 66.21987284852818"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
+            "value": 106116.74194335938,
+            "unit": "ns",
+            "range": "± 773.3800353621523"
           }
         ]
       }
