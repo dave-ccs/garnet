@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797355838548,
+  "lastUpdate": 1797355848988,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -777219,54 +777219,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "jack@metajack.im",
-            "name": "Jack Moffitt",
-            "username": "metajack"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09",
-          "message": "Add 2-bit and 4-bit spherical quantization to vector sets (#2392)\n\n* Add 2-bit and 4-bit spherical quantization to vector sets\n\n* address feedback\n\n---------\n\nCo-authored-by: Jack Moffitt <jackmoffitt@microsoft.com>\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T10:57:13-05:00",
-          "tree_id": "c88d38b5759295860cba4fd90659f192ea6d256f",
-          "url": "https://github.com/microsoft/garnet/commit/7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09"
-        },
-        "date": 1795104038394,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
-            "value": 14598.453501383463,
-            "unit": "ns",
-            "range": "± 209.7766554951093"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
-            "value": 15933.205576578775,
-            "unit": "ns",
-            "range": "± 295.4197935110519"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
-            "value": 12194.329077148437,
-            "unit": "ns",
-            "range": "± 135.33581828686874"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
-            "value": 12815.1907283238,
-            "unit": "ns",
-            "range": "± 82.31323602172024"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "badrishc@microsoft.com",
             "name": "Badrish Chandramouli",
             "username": "badrishc"
@@ -779613,6 +779565,54 @@ window.BENCHMARK_DATA = {
             "value": 12768.991062709263,
             "unit": "ns",
             "range": "± 156.43695174699968"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19b10874bbd668cdf3117eea6a510f8379ca9f8b",
+          "message": "[Lua] Avoid starving LuaTimeoutManager registrations and guard RequestTimeout race (#2467)\n\n* fix(lua): avoid starving LuaTimeoutManager registrations and guard RequestTimeout race\n\n* fix(lua): allow RequestTimeout delivery while SessionScriptCache is draining\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T12:25:44-05:00",
+          "tree_id": "b3405d6fe796c4b5aa51f6ad240071c533cf9d4b",
+          "url": "https://github.com/microsoft/garnet/commit/19b10874bbd668cdf3117eea6a510f8379ca9f8b"
+        },
+        "date": 1797355828727,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
+            "value": 25763.210415179914,
+            "unit": "ns",
+            "range": "± 79.85539946541145"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
+            "value": 28023.21625366211,
+            "unit": "ns",
+            "range": "± 114.44580836439916"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
+            "value": 20559.62808931791,
+            "unit": "ns",
+            "range": "± 17.077995521311625"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
+            "value": 23697.116980416435,
+            "unit": "ns",
+            "range": "± 80.5205612439046"
           }
         ]
       }
