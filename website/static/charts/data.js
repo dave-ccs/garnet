@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797348591402,
+  "lastUpdate": 1797348604461,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -728299,54 +728299,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "15467143+TedHartMS@users.noreply.github.com",
-            "name": "Ted Hart",
-            "username": "TedHartMS"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "fe91df8fa24046a343725c6dde6b6b7c67edc72f",
-          "message": "[Tsavorite] Checkpoint recovery and object-log fixes (#2386)",
-          "timestamp": "2026-11-17T16:20:10-08:00",
-          "tree_id": "35fa0ec0ee679c3af1f77acc7764464170462604",
-          "url": "https://github.com/microsoft/garnet/commit/fe91df8fa24046a343725c6dde6b6b7c67edc72f"
-        },
-        "date": 1794961515762,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: AAD)",
-            "value": 129654.45149739583,
-            "unit": "ns",
-            "range": "± 1125.7629316522566"
-          },
-          {
-            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: ACL)",
-            "value": 61869.042154947914,
-            "unit": "ns",
-            "range": "± 483.97140625128895"
-          },
-          {
-            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: AOF)",
-            "value": 160894.4091796875,
-            "unit": "ns",
-            "range": "± 1161.4066434098802"
-          },
-          {
-            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: None)",
-            "value": 121538.89683314732,
-            "unit": "ns",
-            "range": "± 1131.6218815115692"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "49699333+dependabot[bot]@users.noreply.github.com",
             "name": "dependabot[bot]",
             "username": "dependabot[bot]"
@@ -730693,6 +730645,54 @@ window.BENCHMARK_DATA = {
             "value": 84223.18766276042,
             "unit": "ns",
             "range": "± 993.6061004007811"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "kmontrose@microsoft.com",
+            "name": "kevin-montrose",
+            "username": "kevin-montrose"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8d1940c0c36f3a9499ff8be62267b62419d649a1",
+          "message": "Harden transaction + scan tests (#2492)\n\n* rework some transaction tests to use GCS to reduce flakiness\n\n* rework more transaction tests to use GCS\n\n---------\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-15T10:23:28-05:00",
+          "tree_id": "34f49ee5e1cc208af62f79ab0a7b3e8d151c8b75",
+          "url": "https://github.com/microsoft/garnet/commit/8d1940c0c36f3a9499ff8be62267b62419d649a1"
+        },
+        "date": 1797348572463,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: AAD)",
+            "value": 120137.9638671875,
+            "unit": "ns",
+            "range": "± 1027.0837712077407"
+          },
+          {
+            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: ACL)",
+            "value": 60435.52205403646,
+            "unit": "ns",
+            "range": "± 762.3536955255122"
+          },
+          {
+            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: AOF)",
+            "value": 154366.7326274671,
+            "unit": "ns",
+            "range": "± 3293.3816827738433"
+          },
+          {
+            "name": "BDN.benchmark.Operations.TxnOperations.MultiExec(Params: None)",
+            "value": 115108.87451171875,
+            "unit": "ns",
+            "range": "± 720.9897537362599"
           }
         ]
       }
