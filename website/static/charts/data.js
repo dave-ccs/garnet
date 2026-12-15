@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797355952921,
+  "lastUpdate": 1797355968740,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -724097,90 +724097,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "jack@metajack.im",
-            "name": "Jack Moffitt",
-            "username": "metajack"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09",
-          "message": "Add 2-bit and 4-bit spherical quantization to vector sets (#2392)\n\n* Add 2-bit and 4-bit spherical quantization to vector sets\n\n* address feedback\n\n---------\n\nCo-authored-by: Jack Moffitt <jackmoffitt@microsoft.com>\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T10:57:13-05:00",
-          "tree_id": "c88d38b5759295860cba4fd90659f192ea6d256f",
-          "url": "https://github.com/microsoft/garnet/commit/7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09"
-        },
-        "date": 1795104165951,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
-            "value": 270.03474133355274,
-            "unit": "ns",
-            "range": "± 1.5458888941101059"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
-            "value": 279.7200581550598,
-            "unit": "ns",
-            "range": "± 1.438291965554445"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
-            "value": 260.75741008349826,
-            "unit": "ns",
-            "range": "± 0.9621701687814597"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
-            "value": 257.06377611841475,
-            "unit": "ns",
-            "range": "± 1.4571904089181398"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
-            "value": 304.04220352172854,
-            "unit": "ns",
-            "range": "± 0.88323937233609"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
-            "value": 307.8202131986618,
-            "unit": "ns",
-            "range": "± 0.7429716425311289"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
-            "value": 189.03940909249442,
-            "unit": "ns",
-            "range": "± 1.0205483309974166"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
-            "value": 149.9109092099326,
-            "unit": "ns",
-            "range": "± 0.7436135009198819"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
-            "value": 185.32771298090617,
-            "unit": "ns",
-            "range": "± 1.0860938752586928"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
-            "value": 250.15141745976038,
-            "unit": "ns",
-            "range": "± 1.6142527091681407"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "badrishc@microsoft.com",
             "name": "Badrish Chandramouli",
             "username": "badrishc"
@@ -728291,6 +728207,90 @@ window.BENCHMARK_DATA = {
             "value": 286.9558253288269,
             "unit": "ns",
             "range": "± 2.145487941903664"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19b10874bbd668cdf3117eea6a510f8379ca9f8b",
+          "message": "[Lua] Avoid starving LuaTimeoutManager registrations and guard RequestTimeout race (#2467)\n\n* fix(lua): avoid starving LuaTimeoutManager registrations and guard RequestTimeout race\n\n* fix(lua): allow RequestTimeout delivery while SessionScriptCache is draining\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T12:25:44-05:00",
+          "tree_id": "b3405d6fe796c4b5aa51f6ad240071c533cf9d4b",
+          "url": "https://github.com/microsoft/garnet/commit/19b10874bbd668cdf3117eea6a510f8379ca9f8b"
+        },
+        "date": 1797355943589,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
+            "value": 325.00848606654574,
+            "unit": "ns",
+            "range": "± 1.4122900290601481"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
+            "value": 312.7169369970049,
+            "unit": "ns",
+            "range": "± 2.5517981466728776"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
+            "value": 286.14665949344635,
+            "unit": "ns",
+            "range": "± 0.297936475778708"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
+            "value": 292.0720560734089,
+            "unit": "ns",
+            "range": "± 0.5107556711567011"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
+            "value": 328.4536765905527,
+            "unit": "ns",
+            "range": "± 2.277572541051502"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
+            "value": 350.9848441344041,
+            "unit": "ns",
+            "range": "± 0.4482492379926744"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
+            "value": 225.93814598597012,
+            "unit": "ns",
+            "range": "± 0.3277809855420116"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
+            "value": 190.30885558128358,
+            "unit": "ns",
+            "range": "± 1.0373518741102372"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
+            "value": 222.05177025794984,
+            "unit": "ns",
+            "range": "± 1.2799689037390092"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
+            "value": 299.3384769984654,
+            "unit": "ns",
+            "range": "± 1.2151772407631651"
           }
         ]
       }
