@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797355780993,
+  "lastUpdate": 1797355801913,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -711493,54 +711493,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "jack@metajack.im",
-            "name": "Jack Moffitt",
-            "username": "metajack"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09",
-          "message": "Add 2-bit and 4-bit spherical quantization to vector sets (#2392)\n\n* Add 2-bit and 4-bit spherical quantization to vector sets\n\n* address feedback\n\n---------\n\nCo-authored-by: Jack Moffitt <jackmoffitt@microsoft.com>\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
-          "timestamp": "2026-11-19T10:57:13-05:00",
-          "tree_id": "c88d38b5759295860cba4fd90659f192ea6d256f",
-          "url": "https://github.com/microsoft/garnet/commit/7a3f5f0cc594dfccc0c4edb3774fdba0e4f56f09"
-        },
-        "date": 1795104061247,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: AAD)",
-            "value": 33123.40135779748,
-            "unit": "ns",
-            "range": "± 52.21383946765792"
-          },
-          {
-            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: ACL)",
-            "value": 35837.99012858073,
-            "unit": "ns",
-            "range": "± 559.4319328564488"
-          },
-          {
-            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: AOF)",
-            "value": 48383.86610921224,
-            "unit": "ns",
-            "range": "± 122.8123213759408"
-          },
-          {
-            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: None)",
-            "value": 33670.578885591945,
-            "unit": "ns",
-            "range": "± 188.14712849781364"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "badrishc@microsoft.com",
             "name": "Badrish Chandramouli",
             "username": "badrishc"
@@ -713887,6 +713839,54 @@ window.BENCHMARK_DATA = {
             "value": 45408.680213341344,
             "unit": "ns",
             "range": "± 56.265610108842885"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "90119451+nphungthinh2601@users.noreply.github.com",
+            "name": "Nguyễn Phúc Hưng Thịnh",
+            "username": "nphungthinh2601"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19b10874bbd668cdf3117eea6a510f8379ca9f8b",
+          "message": "[Lua] Avoid starving LuaTimeoutManager registrations and guard RequestTimeout race (#2467)\n\n* fix(lua): avoid starving LuaTimeoutManager registrations and guard RequestTimeout race\n\n* fix(lua): allow RequestTimeout delivery while SessionScriptCache is draining\n\n---------\n\nCo-authored-by: kevin-montrose <kmontrose@microsoft.com>",
+          "timestamp": "2026-12-15T12:25:44-05:00",
+          "tree_id": "b3405d6fe796c4b5aa51f6ad240071c533cf9d4b",
+          "url": "https://github.com/microsoft/garnet/commit/19b10874bbd668cdf3117eea6a510f8379ca9f8b"
+        },
+        "date": 1797355785802,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: AAD)",
+            "value": 42301.426400991586,
+            "unit": "ns",
+            "range": "± 87.07104651252337"
+          },
+          {
+            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: ACL)",
+            "value": 34545.413440410906,
+            "unit": "ns",
+            "range": "± 109.31420318508063"
+          },
+          {
+            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: AOF)",
+            "value": 49134.77521187918,
+            "unit": "ns",
+            "range": "± 409.0339713471457"
+          },
+          {
+            "name": "BDN.benchmark.Operations.ObjectOperations.LPushPop(Params: None)",
+            "value": 34014.856314522876,
+            "unit": "ns",
+            "range": "± 174.74383540753658"
           }
         ]
       }
